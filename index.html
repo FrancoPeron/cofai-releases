@@ -8,7 +8,7 @@
 <meta name="description" content="COFAI: recetas, fichas de cafeteras, guía paso a paso, calculadora y timer para preparar mejor café en casa. Descarga gratis para Android.">
 <meta property="og:title" content="COFAI · Tu barista de bolsillo">
 <meta property="og:description" content="Recetas, cafeteras, guía paso a paso y timer para preparar mejor café en casa. Gratis para Android.">
-<meta property="og:image" content="img/inicio.jpg">
+<meta property="og:image" content="img/app-inicio.jpg">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,8 +20,7 @@
    COLOUR white ground warmed by caramel and peach glows, near-black ink and buttons, the app's gold as accent
    TYPE Inter Tight for titles, Inter for text
    LAYOUT laptop: glass nav, title and download over the stage, bento features on curved bands; phone: one column, phones scaled in a row */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0b0a);--ink:light-dark(#141210,#f5f1ec);--soft:light-dark(#6a645e,#a8a099);--surf:light-dark(#f7f3ee,#1a1613);--line:light-dark(rgba(20,18,16,.08),rgba(255,255,255,.08));--gold:#c8953f;--glow1:light-dark(#f2c27a,#6b4a1c);--glow2:light-dark(#f8d6ad,#3d2a17);--glow3:light-dark(#f3cfae,#2a1d12);--glass:light-dark(rgba(255,255,255,.58),rgba(30,25,21,.55));--glassLine:light-dark(rgba(255,255,255,.8),rgba(255,255,255,.12));--btn:light-dark(#141210,#f5f1ec);--btnInk:light-dark(#fff,#141210)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--ink:#141210;--soft:#6a645e;--surf:#f7f3ee;--line:rgba(20,18,16,.08);--gold:#c8953f;--glow1:#f2c27a;--glow2:#f8d6ad;--glow3:#f3cfae;--glass:rgba(255,255,255,.58);--glassLine:rgba(255,255,255,.8);--btn:#141210;--btnInk:#fff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -46,7 +45,7 @@ nav{max-width:1180px;margin:12px auto 0;display:flex;align-items:center;justify-
 .dl .ic{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(140deg,#e7b866,#b37a2a);color:#fff;flex:none}
 .dl span{line-height:1.25}
 .dl small{display:block;font-size:13px;font-weight:500;opacity:.7}
-.hero{position:relative;margin-top:-80px;padding-top:130px;overflow:hidden;background:radial-gradient(55% 60% at 8% 22%,var(--glow2),transparent 72%),radial-gradient(45% 55% at 95% 12%,var(--glow3),transparent 72%),radial-gradient(60% 50% at 50% 105%,var(--glow1),transparent 75%),linear-gradient(180deg,light-dark(#fff8f0,#120e0b),var(--bg))}
+.hero{position:relative;margin-top:-80px;padding-top:130px;overflow:hidden;background:radial-gradient(55% 60% at 8% 22%,var(--glow2),transparent 72%),radial-gradient(45% 55% at 95% 12%,var(--glow3),transparent 72%),radial-gradient(60% 50% at 50% 105%,var(--glow1),transparent 75%),linear-gradient(180deg,#fff8f0,var(--bg))}
 .hero-top{position:relative;z-index:2;display:grid;justify-items:center;text-align:center;gap:20px}
 .hero h1{font-size:clamp(40px,5.8vw,74px);font-weight:700;max-width:14ch}
 .lead{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:40ch}
@@ -149,9 +148,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
   </div>
   <div class="stage" aria-label="Capturas de la app">
     <div class="blob" aria-hidden="true"></div>
-    <div class="phone"><img src="img/cafetera.jpg" alt="Ficha de la Hario V60 con origen, año, dificultad y receta base"></div>
-    <div class="phone mid"><img src="img/paso.jpg" alt="Paso de la guía con el cronómetro en marcha"></div>
-    <div class="phone"><img src="img/inicio.jpg" alt="Pantalla de inicio de COFAI con recetas y cafeteras"></div>
+    <div class="phone"><img src="img/app-cafetera.jpg" alt="Ficha de la Hario V60 con origen, año, dificultad y receta base"></div>
+    <div class="phone mid"><img src="img/app-paso.jpg" alt="Paso de la guía con el cronómetro en marcha"></div>
+    <div class="phone"><img src="img/app-inicio.jpg" alt="Pantalla de inicio de COFAI con recetas y cafeteras"></div>
     <div class="chip glass c1"><i>°C</i><span><b>94 °C</b>Temperatura</span></div>
     <div class="chip glass c2"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M10 2h4"/></svg></i><span><b>2:45 min</b>Tiempo total</span></div>
     <div class="chip glass c3"><i>g</i><span><b>1:16</b>Café y agua</span></div>
@@ -170,25 +169,25 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
         <h3>Una guía que te lleva de la mano</h3>
         <p>Ajustas la receta a tu taza y después la app marca cada paso con su tiempo.</p>
         <ul><li>Ratio automático</li><li>Temperatura</li><li>Molienda</li></ul>
-        <div class="phone"><img src="img/guia.jpg" alt="" loading="lazy"></div>
+        <div class="phone"><img src="img/app-guia.jpg" alt=""></div>
       </article>
       <article class="card">
         <h3>Cada cafetera, en un vistazo</h3>
         <p>Cómo sale el café, de dónde viene, qué tan difícil es y su receta base para arrancar.</p>
         <ul><li>V60</li><li>Chemex</li><li>AeroPress</li><li>Moka</li><li>y más</li></ul>
-        <div class="phone"><img src="img/lista.jpg" alt="" loading="lazy"></div>
+        <div class="phone"><img src="img/app-lista.jpg" alt=""></div>
       </article>
       <article class="card">
         <h3>La calculadora a tu medida</h3>
         <p>¿Una taza o una jarra para cuatro? Cambias el café o el agua y el resto se acomoda solo.</p>
         <ul><li>Goteo</li><li>Presión</li><li>Inmersión</li></ul>
-        <div class="phone"><img src="img/calculadora.jpg" alt="" loading="lazy"></div>
+        <div class="phone"><img src="img/app-calculadora.jpg" alt=""></div>
       </article>
       <article class="card">
         <h3>Un timer que da gusto mirar</h3>
         <p>Cronómetro o temporizador, con un reloj de arena animado en forma de cafetera.</p>
         <ul><li>Cronómetro</li><li>Temporizador</li></ul>
-        <div class="phone"><img src="img/timer.jpg" alt="" loading="lazy"></div>
+        <div class="phone"><img src="img/app-timer.jpg" alt=""></div>
       </article>
     </div>
     <div class="extras">
