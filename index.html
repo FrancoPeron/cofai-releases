@@ -58,8 +58,8 @@ nav{max-width:1180px;margin:12px auto 0;display:flex;align-items:center;justify-
 .phone::before{content:"";position:absolute;right:calc(var(--f) * -1.2);top:19%;width:calc(var(--f) * 1.4);height:7%;border-radius:0 3px 3px 0;background:linear-gradient(90deg,#9c948a,#e6dfd6);box-shadow:0 calc(var(--r) * 3.2) 0 0 #c4bcb2}
 .scr{width:100%;height:100%;border-radius:calc(var(--r) - var(--f));background:#1f1a17;padding:var(--b)}
 .disp{position:relative;width:100%;height:100%;border-radius:calc(var(--r) - var(--f) - var(--b) + 2px);overflow:hidden;background:#fbf9f6;display:flex;flex-direction:column}
-.sb{flex:none;position:relative;height:clamp(13px,1.75vw,21px);display:flex;align-items:center;justify-content:space-between;padding:0 10% 0 11%;font:600 clamp(6.5px,.72vw,10px)/1 Inter,system-ui,sans-serif;color:#141210}
-.sb::after{content:"";position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);width:clamp(5px,.62vw,8px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#3d5266 0 18%,#0b0b0c 42%);box-shadow:0 0 0 1px #000}
+.sb{flex:none;position:relative;height:clamp(15px,2vw,24px);display:flex;align-items:center;justify-content:space-between;padding:0 10% 0 11%;font:600 clamp(6.5px,.72vw,10px)/1 Inter,system-ui,sans-serif;color:#141210}
+.sb::before{content:"";position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);width:31%;height:68%;border-radius:999px;background:#060606;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.07),0 .5px 1px rgba(0,0,0,.25)}.sb::after{content:"";position:absolute;left:63%;top:56%;transform:translate(-100%,-50%);height:40%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 34%,#7fa6c9 0 8%,#24405e 22%,#0d1724 48%,#050608 70%);box-shadow:0 0 0 .6px #1d2228}
 .sb svg{height:62%;width:auto}
 .disp img{flex:1;min-height:0;width:100%;object-fit:cover;object-position:top}
 .glare{position:absolute;inset:var(--f);border-radius:calc(var(--r) - var(--f));pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 24%,transparent 38%)}
