@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>COFAI para Android</title>
-<meta name="claude:search" content="Página de presentación de COFAI, una app de Android para preparar café de especialidad en casa. Diseño blanco y moderno con capturas reales de la app en marcos de celular, funciones en tarjetas tipo mosaico, pasos de instalación, preguntas frecuentes y botón para descargar la APK. Es una landing page de producto.">
+<meta name="claude:search" content="Página de presentación de COFAI, una app de Android para preparar café de especialidad en casa. Diseño moderno con degradados cálidos, formas orgánicas y etiquetas de vidrio sobre capturas reales de la app en marcos de celular, funciones en tarjetas tipo mosaico, pasos de instalación, preguntas frecuentes y botón para descargar la APK. Es una landing page de producto.">
 <meta name="description" content="COFAI: recetas, fichas de cafeteras, guía paso a paso, calculadora y timer para preparar mejor café en casa. Descarga gratis para Android.">
 <meta property="og:title" content="COFAI · Tu barista de bolsillo">
 <meta property="og:description" content="Recetas, cafeteras, guía paso a paso y timer para preparar mejor café en casa. Gratis para Android.">
@@ -14,67 +14,90 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE clean, modern product page; calm and confident, lots of white
-   IDEA a well-lit café counter: white surfaces, the app's screens as the only colour
-   PICTURE three real app screens in thin phone frames, standing in a pale panel
-   COLOUR white ground, near-black ink and buttons, warm grey surfaces, the app's gold only for small accents
+/* VOICE modern product page, warm and light; calm confidence
+   IDEA morning light through a café window: soft caramel glows, frosted glass, a slow crema swirl
+   PICTURE three real app screens in crisp phone frames over a morphing caramel blob, glass chips with brew numbers floating around
+   COLOUR white ground warmed by caramel and peach glows, near-black ink and buttons, the app's gold as accent
    TYPE Inter Tight for titles, Inter for text
-   LAYOUT laptop: title and download on top, phone panel full width beneath, bento cards for features; phone: one column, phones scaled in a row */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0c0d);--ink:light-dark(#0f0f10,#f4f4f5);--soft:light-dark(#66666d,#a1a1aa);--surf:light-dark(#f5f4f2,#18181a);--line:light-dark(#ebe9e6,#27272a);--gold:#c8953f;--btn:light-dark(#0f0f10,#f4f4f5);--btnInk:light-dark(#fff,#0f0f10)}
+   LAYOUT laptop: glass nav, title and download over the stage, bento features on curved bands; phone: one column, phones scaled in a row */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0b0a);--ink:light-dark(#141210,#f5f1ec);--soft:light-dark(#6a645e,#a8a099);--surf:light-dark(#f7f3ee,#1a1613);--line:light-dark(rgba(20,18,16,.08),rgba(255,255,255,.08));--gold:#c8953f;--glow1:light-dark(#f2c27a,#6b4a1c);--glow2:light-dark(#f8d6ad,#3d2a17);--glow3:light-dark(#f3cfae,#2a1d12);--glass:light-dark(rgba(255,255,255,.58),rgba(30,25,21,.55));--glassLine:light-dark(rgba(255,255,255,.8),rgba(255,255,255,.12));--btn:light-dark(#141210,#f5f1ec);--btnInk:light-dark(#fff,#141210)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{margin:0;font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+h1,h2,h3{margin:0;font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
 p{margin:0}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;font:700 20px "Inter Tight",Inter,sans-serif;letter-spacing:.02em;text-decoration:none}
-.brand img{width:34px;height:34px}
-.links{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.glass{background:var(--glass);border:1px solid var(--glassLine);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4)}
+header{position:sticky;top:12px;z-index:20;padding:0 max(3vw,12px)}
+nav{max-width:1180px;margin:12px auto 0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 8px 8px 18px;border-radius:999px;box-shadow:0 8px 30px -18px rgba(60,40,20,.35)}
+.brand{display:flex;align-items:center;gap:10px;font:700 19px "Inter Tight",Inter,sans-serif;letter-spacing:.02em;text-decoration:none}
+.brand img{width:30px;height:30px}
+.links{display:flex;gap:26px;align-items:center}
 .links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--soft)}
 .links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:12px;background:var(--btn);color:var(--btnInk);text-decoration:none;border-radius:999px;font-weight:600;transition:transform .15s ease,opacity .15s ease}
-.btn:hover{opacity:.88;transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--btn);color:var(--btnInk);text-decoration:none;border-radius:999px;font-weight:600;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px -12px rgba(20,18,16,.6)}
 .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .links a.btn{color:var(--btnInk);padding:10px 18px;min-height:44px;font-size:15px}
-.dl{padding:12px 26px 12px 16px;min-height:60px;font-size:17px}
-.dl .ic{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#fff;flex:none}
+.dl{padding:12px 26px 12px 14px;min-height:62px;font-size:17px}
+.dl .ic{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(140deg,#e7b866,#b37a2a);color:#fff;flex:none}
 .dl span{line-height:1.25}
 .dl small{display:block;font-size:13px;font-weight:500;opacity:.7}
-.hero{padding-top:clamp(32px,6vw,80px)}
-.hero-top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
-.hero h1{font-size:clamp(42px,6.4vw,80px);font-weight:700}
-.hero-side{display:grid;gap:22px;justify-items:start}
-.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:36ch}
-.facts{display:flex;gap:8px;flex-wrap:wrap}
-.facts span{font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--surf);white-space:nowrap}
-.stage{margin-top:clamp(36px,5vw,64px);background:var(--surf);border-radius:clamp(24px,3vw,40px);padding:clamp(28px,5vw,64px) clamp(12px,3vw,40px) 0;overflow:hidden;display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,3vw,40px);height:clamp(360px,52vw,640px)}
-.phone{flex:none;width:clamp(120px,21vw,270px);aspect-ratio:736/1624;border-radius:clamp(22px,3.4vw,44px);background:#0f0f10;padding:clamp(4px,.55vw,7px);box-shadow:0 1px 0 1px rgba(0,0,0,.04),0 24px 48px -24px rgba(15,15,16,.35)}
-.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:clamp(18px,2.9vw,38px)}
-.stage .phone{align-self:flex-start;transform:translateY(14%)}
-.stage .phone.mid{width:clamp(140px,24vw,300px);transform:none}
+.hero{position:relative;margin-top:-80px;padding-top:130px;overflow:hidden;background:radial-gradient(55% 60% at 8% 22%,var(--glow2),transparent 72%),radial-gradient(45% 55% at 95% 12%,var(--glow3),transparent 72%),radial-gradient(60% 50% at 50% 105%,var(--glow1),transparent 75%),linear-gradient(180deg,light-dark(#fff8f0,#120e0b),var(--bg))}
+.hero-top{position:relative;z-index:2;display:grid;justify-items:center;text-align:center;gap:20px}
+.hero h1{font-size:clamp(40px,5.8vw,74px);font-weight:700;max-width:14ch}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--soft);max-width:40ch}
+.facts{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.facts span{font-size:14px;font-weight:500;padding:6px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px -8px rgba(60,40,20,.3)}
+.stage{position:relative;margin-top:clamp(28px,3.5vw,44px);height:clamp(380px,50vw,600px);display:flex;justify-content:center;align-items:flex-start;gap:clamp(12px,3vw,44px)}
+.blob{position:absolute;left:50%;top:6%;width:min(760px,92vw);aspect-ratio:1.35;transform:translateX(-50%);background:linear-gradient(135deg,#f3c47a 0%,#d39a4a 45%,#9c6326 100%);border-radius:58% 42% 51% 49%/55% 47% 53% 45%;opacity:.9;animation:morph 14s ease-in-out infinite alternate}
+.blob::after{content:"";position:absolute;inset:10%;border-radius:inherit;background:radial-gradient(closest-side,rgba(255,255,255,.45),transparent);filter:blur(8px)}
+@keyframes morph{0%{border-radius:58% 42% 51% 49%/55% 47% 53% 45%}50%{border-radius:42% 58% 38% 62%/48% 60% 40% 52%}100%{border-radius:52% 48% 63% 37%/40% 52% 48% 60%}}
+.phone{position:relative;z-index:1;flex:none;width:clamp(124px,20vw,262px);aspect-ratio:375/812;border-radius:clamp(14px,1.9vw,24px);background:#111;padding:clamp(4px,.45vw,6px);box-shadow:0 30px 60px -30px rgba(60,35,10,.6),0 0 0 1px rgba(255,255,255,.08) inset}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:clamp(10px,1.45vw,18px)}
+.stage .phone{margin-top:9%}
+.stage .phone.mid{width:clamp(146px,23vw,300px);margin-top:0}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:18px;box-shadow:0 12px 30px -16px rgba(60,40,20,.45);font-size:14px;line-height:1.2;white-space:nowrap}
+.chip b{display:block;font:700 18px "Inter Tight",Inter,sans-serif;letter-spacing:-.02em}
+.chip i{display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:linear-gradient(140deg,#f2c880,#c8953f);color:#fff;font-style:normal;flex:none}
+.c1{left:max(2%,calc(50% - 470px));top:22%}
+.c2{right:max(2%,calc(50% - 470px));top:12%}
+.c3{right:max(4%,calc(50% - 420px));top:62%}
+.wave{display:block;width:100%;height:clamp(40px,6vw,90px);margin-top:-1px;color:var(--surf)}
 .band{padding-block:clamp(64px,9vw,120px)}
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(24px,5vw,80px);align-items:end}
+.feats{background:var(--surf);position:relative;overflow:hidden}
+.feats::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-120px;border-radius:50%;background:radial-gradient(closest-side,var(--glow2),transparent);pointer-events:none}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(24px,5vw,80px);align-items:end;position:relative}
 .sec-title{font-size:clamp(32px,4.2vw,52px);font-weight:700}
 .sec-lead{color:var(--soft);font-size:18px;max-width:46ch}
-.bento{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(36px,5vw,56px)}
-.card{background:var(--surf);border-radius:28px;padding:clamp(24px,3vw,40px) clamp(24px,3vw,40px) 0;overflow:hidden;display:flex;flex-direction:column;height:clamp(500px,46vw,580px)}
+.bento{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:clamp(36px,5vw,56px)}
+.card{position:relative;background:var(--bg);border-radius:36px 36px 36px 120px;padding:clamp(26px,3vw,40px) clamp(26px,3vw,40px) 0;overflow:hidden;display:flex;flex-direction:column;height:clamp(500px,46vw,580px);grid-column:span 3;box-shadow:0 1px 0 var(--line)}
+.card:nth-child(2){border-radius:36px 120px 36px 36px}
+.card:nth-child(3){border-radius:120px 36px 36px 36px}
+.card:nth-child(4){border-radius:36px 36px 120px 36px}
+.card::before{content:"";position:absolute;width:75%;aspect-ratio:1;left:50%;bottom:-30%;transform:translateX(-50%);border-radius:46% 54% 60% 40%/50% 42% 58% 50%;background:linear-gradient(160deg,var(--glow1),var(--glow2));opacity:.75}
+.card>*{position:relative}
 .card h3{font-size:clamp(24px,2.4vw,30px);font-weight:700}
 .card p{color:var(--soft);margin-top:10px;max-width:40ch}
 .card ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.card li{font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
-.card .phone{margin:36px auto 0;width:clamp(200px,21vw,250px)}
-.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
-.extra{border:1px solid var(--line);border-radius:24px;padding:24px}
-.extra svg{color:var(--gold);margin-bottom:14px}
+.card li{font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--surf)}
+.card .phone{margin:34px auto 0;width:clamp(200px,21vw,250px)}
+.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px;position:relative}
+.extra{border-radius:28px;padding:26px;background:var(--bg)}
+.extra .ico{display:grid;place-items:center;width:46px;height:46px;border-radius:16px;background:linear-gradient(140deg,var(--glow2),var(--glow1));color:#8a5a14;margin-bottom:16px}
 .extra b{display:block;font-size:17px;margin-bottom:4px}
 .extra p{color:var(--soft);font-size:15px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:clamp(36px,5vw,56px) 0 0;padding:0;list-style:none;counter-reset:s}
-.steps li{counter-increment:s;background:var(--surf);border-radius:24px;padding:28px}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--btn);color:var(--btnInk);font-weight:600;margin-bottom:18px}
+.wave.down{transform:scaleY(-1)}
+.install{position:relative;overflow:hidden}
+.install::before,.install::after{content:"";position:absolute;border-radius:50%;pointer-events:none;z-index:-1}
+.install::before{width:620px;height:420px;left:-200px;top:20%;background:radial-gradient(closest-side,var(--glow2),transparent)}
+.install::after{width:520px;height:420px;right:-160px;bottom:-60px;background:radial-gradient(closest-side,var(--glow3),transparent)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:clamp(36px,5vw,56px) 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-radius:28px;padding:28px;box-shadow:0 12px 40px -24px rgba(60,40,20,.35)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--btn);color:var(--btnInk);font-weight:600;margin-bottom:18px}
 .steps b{display:block;font:700 21px "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin-bottom:6px}
 .steps p{color:var(--soft);font-size:15px}
 .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,80px);align-items:start}
@@ -86,21 +109,23 @@ summary::after{content:"+";font-size:24px;font-weight:400;color:var(--soft);flex
 details[open] summary::after{transform:rotate(45deg)}
 summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:6px}
 details p{color:var(--soft);padding:0 0 20px;max-width:60ch}
-.closing{background:#0f0f10;color:#f4f4f5;border-radius:clamp(24px,3vw,40px);padding:clamp(40px,6vw,80px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.closing{position:relative;overflow:hidden;background:#15110e;color:#f5f1ec;border-radius:48px 48px 48px 140px;padding:clamp(40px,6vw,84px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.closing::before{content:"";position:absolute;width:560px;height:560px;right:-120px;top:-260px;border-radius:44% 56% 52% 48%/56% 44% 56% 44%;background:radial-gradient(closest-side,rgba(232,176,92,.55),transparent);pointer-events:none}
+.closing>*{position:relative}
 .closing h2{font-size:clamp(32px,4.4vw,52px);font-weight:700;max-width:15ch}
-.closing p{color:#a1a1aa;margin-top:12px}
-.closing .btn{background:#fff;color:#0f0f10}
+.closing p{color:#b3aaa1;margin-top:12px}
+.closing .btn{background:#fff;color:#141210}
 footer{padding-block:40px;font-size:14px;color:var(--soft)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
-@media(max-width:900px){.hero-top,.head,.faq{grid-template-columns:minmax(0,1fr);align-items:start}}
-@media(max-width:760px){.bento,.extras,.steps{grid-template-columns:minmax(0,1fr)}.card{height:520px}.card .phone{width:min(62vw,240px)}.links a:not(.btn){display:none}}
-@media(max-width:480px){.stage{height:auto;padding-bottom:0}.stage .phone{width:27vw}.stage .phone.mid{width:34vw}.dl{width:100%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
+@media(max-width:900px){.head,.faq{grid-template-columns:minmax(0,1fr);align-items:start}.c1,.c3{display:none}.c2{right:2%;top:2%}}
+@media(max-width:760px){.bento,.extras,.steps{grid-template-columns:minmax(0,1fr)}.card{grid-column:auto;height:520px}.card .phone{width:min(62vw,240px)}.links a:not(.btn){display:none}.card,.card:nth-child(n){border-radius:32px 32px 32px 96px}.closing{border-radius:36px 36px 36px 96px}}
+@media(max-width:480px){.stage{height:auto;min-height:0;padding-bottom:40px}.stage .phone{width:27vw}.stage .phone.mid{width:34vw}.dl{width:100%}.c2{display:none}.blob{top:20%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.blob{animation:none}.btn{transition:none}.btn:hover{transform:none}}
 </style>
 </head>
 <body>
-<header class="wrap">
-  <nav>
+<header>
+  <nav class="glass">
     <a class="brand" href="#"><img src="img/logo.png" alt="">COFAI</a>
     <div class="links">
       <a href="#funciones">Funciones</a>
@@ -112,80 +137,86 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:
 </header>
 
 <main>
-<section class="hero wrap">
-  <div class="hero-top">
+<section class="hero">
+  <div class="wrap hero-top">
     <h1>Prepara en casa el café que te gusta de la cafetería</h1>
-    <div class="hero-side">
-      <p class="lead">Recetas, cafeteras explicadas sin vueltas y una guía que te acompaña paso a paso, con el timer en la mano.</p>
-      <a class="btn dl js-dl" href="https://github.com/FrancoPeron/cofai-releases/releases/download/v1.1.0/COFAI-1.1.0.apk">
-        <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></span>
-        <span>Descargar para Android<small class="js-ver">Versión 1.1.0 · APK de 16 MB</small></span>
-      </a>
-      <div class="facts"><span>Gratis</span><span>Sin registro</span><span>Android</span></div>
-    </div>
+    <p class="lead">Recetas, cafeteras explicadas sin vueltas y una guía que te acompaña paso a paso, con el timer en la mano.</p>
+    <a class="btn dl js-dl" href="https://github.com/FrancoPeron/cofai-releases/releases/download/v1.1.0/COFAI-1.1.0.apk">
+      <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></span>
+      <span>Descargar para Android<small class="js-ver">Versión 1.1.0 · APK de 16 MB</small></span>
+    </a>
+    <div class="facts"><span class="glass">Gratis</span><span class="glass">Sin registro</span><span class="glass">Android</span></div>
   </div>
   <div class="stage" aria-label="Capturas de la app">
+    <div class="blob" aria-hidden="true"></div>
     <div class="phone"><img src="img/cafetera.jpg" alt="Ficha de la Hario V60 con origen, año, dificultad y receta base"></div>
-    <div class="phone mid"><img src="img/inicio.jpg" alt="Pantalla de inicio de COFAI con recetas y cafeteras"></div>
-    <div class="phone"><img src="img/guia.jpg" alt="Guía de preparación con café, ratio, agua, temperatura y molienda"></div>
+    <div class="phone mid"><img src="img/paso.jpg" alt="Paso de la guía con el cronómetro en marcha"></div>
+    <div class="phone"><img src="img/inicio.jpg" alt="Pantalla de inicio de COFAI con recetas y cafeteras"></div>
+    <div class="chip glass c1"><i>°C</i><span><b>94 °C</b>Temperatura</span></div>
+    <div class="chip glass c2"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M10 2h4"/></svg></i><span><b>2:45 min</b>Tiempo total</span></div>
+    <div class="chip glass c3"><i>g</i><span><b>1:16</b>Café y agua</span></div>
   </div>
 </section>
 
-<section class="band wrap" id="funciones">
-  <div class="head">
-    <h2 class="sec-title">Todo lo que necesitas junto a la cafetera</h2>
-    <p class="sec-lead">Nada de planillas ni videos de veinte minutos: abres la receta, ajustas las cantidades y la app te va diciendo qué hacer.</p>
-  </div>
-  <div class="bento">
-    <article class="card">
-      <h3>Una guía que te lleva de la mano</h3>
-      <p>Ajustas la receta a tu taza y después la app marca cada paso con su tiempo.</p>
-      <ul><li>Ratio automático</li><li>Temperatura</li><li>Molienda</li></ul>
-      <div class="phone"><img src="img/guia.jpg" alt="" loading="lazy"></div>
-    </article>
-    <article class="card">
-      <h3>Cada cafetera, en un vistazo</h3>
-      <p>Cómo sale el café, de dónde viene, qué tan difícil es y su receta base para arrancar.</p>
-      <ul><li>V60</li><li>Chemex</li><li>AeroPress</li><li>Moka</li><li>y más</li></ul>
-      <div class="phone"><img src="img/cafetera.jpg" alt="" loading="lazy"></div>
-    </article>
-    <article class="card">
-      <h3>La calculadora a tu medida</h3>
-      <p>¿Una taza o una jarra para cuatro? Cambias el café o el agua y el resto se acomoda solo.</p>
-      <ul><li>Goteo</li><li>Presión</li><li>Inmersión</li></ul>
-      <div class="phone"><img src="img/calculadora.jpg" alt="" loading="lazy"></div>
-    </article>
-    <article class="card">
-      <h3>Un timer que da gusto mirar</h3>
-      <p>Cronómetro o temporizador, con un reloj de arena animado en forma de cafetera.</p>
-      <ul><li>Cronómetro</li><li>Temporizador</li></ul>
-      <div class="phone"><img src="img/timer.jpg" alt="" loading="lazy"></div>
-    </article>
-  </div>
-  <div class="extras">
-    <div class="extra"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg><b>Tus recetas guardadas</b><p>Crea las tuyas, marca favoritas y bórralas cuando quieras.</p></div>
-    <div class="extra"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg><b>Todo queda en tu celular</b><p>Tus datos se guardan en el dispositivo. No hace falta crear cuenta.</p></div>
-    <div class="extra"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg><b>Avisa cuando hay novedades</b><p>Si sale una versión nueva, la app te lo dice y la bajas con un toque.</p></div>
+<svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 60C240 10 420 10 720 50s520 40 720-10v50H0Z"/></svg>
+<section class="feats" id="funciones">
+  <div class="wrap band" style="padding-top:clamp(32px,5vw,64px)">
+    <div class="head">
+      <h2 class="sec-title">Todo lo que necesitas junto a la cafetera</h2>
+      <p class="sec-lead">Nada de planillas ni videos de veinte minutos: abres la receta, ajustas las cantidades y la app te va diciendo qué hacer.</p>
+    </div>
+    <div class="bento">
+      <article class="card">
+        <h3>Una guía que te lleva de la mano</h3>
+        <p>Ajustas la receta a tu taza y después la app marca cada paso con su tiempo.</p>
+        <ul><li>Ratio automático</li><li>Temperatura</li><li>Molienda</li></ul>
+        <div class="phone"><img src="img/guia.jpg" alt="" loading="lazy"></div>
+      </article>
+      <article class="card">
+        <h3>Cada cafetera, en un vistazo</h3>
+        <p>Cómo sale el café, de dónde viene, qué tan difícil es y su receta base para arrancar.</p>
+        <ul><li>V60</li><li>Chemex</li><li>AeroPress</li><li>Moka</li><li>y más</li></ul>
+        <div class="phone"><img src="img/lista.jpg" alt="" loading="lazy"></div>
+      </article>
+      <article class="card">
+        <h3>La calculadora a tu medida</h3>
+        <p>¿Una taza o una jarra para cuatro? Cambias el café o el agua y el resto se acomoda solo.</p>
+        <ul><li>Goteo</li><li>Presión</li><li>Inmersión</li></ul>
+        <div class="phone"><img src="img/calculadora.jpg" alt="" loading="lazy"></div>
+      </article>
+      <article class="card">
+        <h3>Un timer que da gusto mirar</h3>
+        <p>Cronómetro o temporizador, con un reloj de arena animado en forma de cafetera.</p>
+        <ul><li>Cronómetro</li><li>Temporizador</li></ul>
+        <div class="phone"><img src="img/timer.jpg" alt="" loading="lazy"></div>
+      </article>
+    </div>
+    <div class="extras">
+      <div class="extra"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></span><b>Tus recetas guardadas</b><p>Crea las tuyas, marca favoritas y bórralas cuando quieras.</p></div>
+      <div class="extra"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><b>Todo queda en tu celular</b><p>Tus datos se guardan en el dispositivo. No hace falta crear cuenta.</p></div>
+      <div class="extra"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><b>Avisa cuando hay novedades</b><p>Si sale una versión nueva, la app te lo dice y la bajas con un toque.</p></div>
+    </div>
   </div>
 </section>
+<svg class="wave down" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 60C240 10 420 10 720 50s520 40 720-10v50H0Z"/></svg>
 
-<section class="band wrap" id="instalar" style="padding-top:0">
-  <div class="head">
-    <h2 class="sec-title">Instalarla lleva un minuto</h2>
-    <p class="sec-lead">COFAI todavía no está en Google Play, así que se instala desde el archivo APK. Se hace una sola vez.</p>
+<section class="install band" id="instalar">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="sec-title">Instalarla lleva un minuto</h2>
+      <p class="sec-lead">COFAI todavía no está en Google Play, así que se instala desde el archivo APK. Se hace una sola vez.</p>
+    </div>
+    <ol class="steps">
+      <li class="glass"><b>Descárgala</b><p>Toca el botón desde tu celular Android. Se baja un archivo de unos 16 MB.</p></li>
+      <li class="glass"><b>Permite la instalación</b><p>Si Android pregunta, acepta instalar apps desde tu navegador o tu gestor de archivos.</p></li>
+      <li class="glass"><b>Ábrela y a preparar</b><p>Toca «Instalar», abre COFAI y elige tu primera receta.</p></li>
+    </ol>
   </div>
-  <ol class="steps">
-    <li><b>Descárgala</b><p>Toca el botón desde tu celular Android. Se baja un archivo de unos 16 MB.</p></li>
-    <li><b>Permite la instalación</b><p>Si Android pregunta, acepta instalar apps desde tu navegador o tu gestor de archivos.</p></li>
-    <li><b>Ábrela y a preparar</b><p>Toca «Instalar», abre COFAI y elige tu primera receta.</p></li>
-  </ol>
 </section>
 
 <section class="band wrap" id="preguntas" style="padding-top:0">
   <div class="faq">
-    <div>
-      <h2 class="sec-title">Preguntas frecuentes</h2>
-    </div>
+    <h2 class="sec-title">Preguntas frecuentes</h2>
     <div>
       <details open><summary>¿Es gratis?</summary><p>Sí, es gratis y no tienes que registrarte.</p></details>
       <details><summary>¿Funciona en iPhone?</summary><p>Por ahora solo está para Android.</p></details>
